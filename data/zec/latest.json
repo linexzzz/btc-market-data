@@ -3,7 +3,7 @@
   "source": "OKX",
   "instrument": "ZEC-USDT-SWAP",
   "contract_type": "USDT-margined perpetual",
-  "checked_at_utc": "2026-12-01T10:41:29.164000+00:00",
+  "checked_at_utc": "2026-12-01T14:10:42.480000+00:00",
   "timeframes": {
     "D1": {
       "api_bar": "1Dutc",
@@ -2437,21 +2437,10 @@
     "4H": {
       "api_bar": "4H",
       "candle_count": 220,
-      "latest_close_utc": "2026-12-01T08:00:00+00:00",
-      "previous_20_avg_volume_zec": "251566.7575",
-      "latest_rvol_zec": "0.6792986151995857401787277081",
+      "latest_close_utc": "2026-12-01T12:00:00+00:00",
+      "previous_20_avg_volume_zec": "254054.388",
+      "latest_rvol_zec": "0.8188330523934898538339751093",
       "candles": [
-        {
-          "open_ms": 1792944000000,
-          "close_ms": 1792958400000,
-          "open": "1209.9",
-          "high": "1238.44",
-          "low": "1204.96",
-          "close": "1218",
-          "volume_contracts": "11442224",
-          "volume_zec": "114422.24",
-          "volume_usdt": "140110765.6208"
-        },
         {
           "open_ms": 1792958400000,
           "close_ms": 1792972800000,
@@ -4860,60 +4849,27 @@
           "volume_contracts": "17088895",
           "volume_zec": "170888.95",
           "volume_usdt": "144054284.1116"
+        },
+        {
+          "open_ms": 1796112000000,
+          "close_ms": 1796126400000,
+          "open": "846.52",
+          "high": "853.41",
+          "low": "835.21",
+          "close": "841.87",
+          "volume_contracts": "20802813",
+          "volume_zec": "208028.13",
+          "volume_usdt": "175632075.7823"
         }
       ]
     },
     "1H": {
       "api_bar": "1H",
       "candle_count": 220,
-      "latest_close_utc": "2026-12-01T10:00:00+00:00",
-      "previous_20_avg_volume_zec": "84502.6235",
-      "latest_rvol_zec": "0.9293750507047866981313307983",
+      "latest_close_utc": "2026-12-01T14:00:00+00:00",
+      "previous_20_avg_volume_zec": "71620.375",
+      "latest_rvol_zec": "1.097220588414958732064723202",
       "candles": [
-        {
-          "open_ms": 1795327200000,
-          "close_ms": 1795330800000,
-          "open": "779.51",
-          "high": "790.81",
-          "low": "779.2",
-          "close": "784.58",
-          "volume_contracts": "5851630",
-          "volume_zec": "58516.3",
-          "volume_usdt": "45995970.3236"
-        },
-        {
-          "open_ms": 1795330800000,
-          "close_ms": 1795334400000,
-          "open": "784.57",
-          "high": "789",
-          "low": "780.01",
-          "close": "785.87",
-          "volume_contracts": "2785269",
-          "volume_zec": "27852.69",
-          "volume_usdt": "21836574.8636"
-        },
-        {
-          "open_ms": 1795334400000,
-          "close_ms": 1795338000000,
-          "open": "785.88",
-          "high": "804.67",
-          "low": "784.81",
-          "close": "793.61",
-          "volume_contracts": "7392588",
-          "volume_zec": "73925.88",
-          "volume_usdt": "58725282.2482"
-        },
-        {
-          "open_ms": 1795338000000,
-          "close_ms": 1795341600000,
-          "open": "793.6",
-          "high": "806.67",
-          "low": "790",
-          "close": "801.33",
-          "volume_contracts": "5516203",
-          "volume_zec": "55162.03",
-          "volume_usdt": "43961516.0575"
-        },
         {
           "open_ms": 1795341600000,
           "close_ms": 1795345200000,
@@ -7289,93 +7245,60 @@
           "volume_contracts": "7853463",
           "volume_zec": "78534.63",
           "volume_usdt": "66381810.4592"
+        },
+        {
+          "open_ms": 1796119200000,
+          "close_ms": 1796122800000,
+          "open": "836.74",
+          "high": "851.02",
+          "low": "836.64",
+          "close": "849.02",
+          "volume_contracts": "4901695",
+          "volume_zec": "49016.95",
+          "volume_usdt": "41363458.2175"
+        },
+        {
+          "open_ms": 1796122800000,
+          "close_ms": 1796126400000,
+          "open": "849.02",
+          "high": "852.96",
+          "low": "840.41",
+          "close": "841.87",
+          "volume_contracts": "3626561",
+          "volume_zec": "36265.61",
+          "volume_usdt": "30717937.7063"
+        },
+        {
+          "open_ms": 1796126400000,
+          "close_ms": 1796130000000,
+          "open": "841.81",
+          "high": "867.53",
+          "low": "841.26",
+          "close": "854.12",
+          "volume_contracts": "8287822",
+          "volume_zec": "82878.22",
+          "volume_usdt": "70885585.4276"
+        },
+        {
+          "open_ms": 1796130000000,
+          "close_ms": 1796133600000,
+          "open": "854.12",
+          "high": "859.3",
+          "low": "838.79",
+          "close": "845.08",
+          "volume_contracts": "7858335",
+          "volume_zec": "78583.35",
+          "volume_usdt": "66769074.8816"
         }
       ]
     },
     "30m": {
       "api_bar": "30m",
       "candle_count": 220,
-      "latest_close_utc": "2026-12-01T10:30:00+00:00",
-      "previous_20_avg_volume_zec": "33651.433",
-      "latest_rvol_zec": "0.5589889738127942426701412686",
+      "latest_close_utc": "2026-12-01T14:00:00+00:00",
+      "previous_20_avg_volume_zec": "26425.7255",
+      "latest_rvol_zec": "1.544838948697926950009376280",
       "candles": [
-        {
-          "open_ms": 1795725000000,
-          "close_ms": 1795726800000,
-          "open": "719.86",
-          "high": "721.91",
-          "low": "716.88",
-          "close": "718.23",
-          "volume_contracts": "1616853",
-          "volume_zec": "16168.53",
-          "volume_usdt": "11629766.2003"
-        },
-        {
-          "open_ms": 1795726800000,
-          "close_ms": 1795728600000,
-          "open": "718.23",
-          "high": "722.46",
-          "low": "717.62",
-          "close": "718.7",
-          "volume_contracts": "1368200",
-          "volume_zec": "13682",
-          "volume_usdt": "9848624.3135"
-        },
-        {
-          "open_ms": 1795728600000,
-          "close_ms": 1795730400000,
-          "open": "718.71",
-          "high": "723.81",
-          "low": "714.1",
-          "close": "715.22",
-          "volume_contracts": "2305768",
-          "volume_zec": "23057.68",
-          "volume_usdt": "16574833.0219"
-        },
-        {
-          "open_ms": 1795730400000,
-          "close_ms": 1795732200000,
-          "open": "715.21",
-          "high": "715.21",
-          "low": "700.8",
-          "close": "701.63",
-          "volume_contracts": "4282497",
-          "volume_zec": "42824.97",
-          "volume_usdt": "30307128.3689"
-        },
-        {
-          "open_ms": 1795732200000,
-          "close_ms": 1795734000000,
-          "open": "701.63",
-          "high": "704.88",
-          "low": "691.37",
-          "close": "695.63",
-          "volume_contracts": "3011308",
-          "volume_zec": "30113.08",
-          "volume_usdt": "21040496.7472"
-        },
-        {
-          "open_ms": 1795734000000,
-          "close_ms": 1795735800000,
-          "open": "695.63",
-          "high": "696.04",
-          "low": "676.64",
-          "close": "679.12",
-          "volume_contracts": "5288037",
-          "volume_zec": "52880.37",
-          "volume_usdt": "36251404.9841"
-        },
-        {
-          "open_ms": 1795735800000,
-          "close_ms": 1795737600000,
-          "open": "679.11",
-          "high": "687.42",
-          "low": "677.16",
-          "close": "682.21",
-          "volume_contracts": "2940862",
-          "volume_zec": "29408.62",
-          "volume_usdt": "20073302.1444"
-        },
         {
           "open_ms": 1795737600000,
           "close_ms": 1795739400000,
@@ -9718,170 +9641,93 @@
           "volume_contracts": "1881078",
           "volume_zec": "18810.78",
           "volume_usdt": "15803859.6069"
+        },
+        {
+          "open_ms": 1796121000000,
+          "close_ms": 1796122800000,
+          "open": "837.89",
+          "high": "851.02",
+          "low": "837.83",
+          "close": "849.02",
+          "volume_contracts": "3020617",
+          "volume_zec": "30206.17",
+          "volume_usdt": "25559598.6106"
+        },
+        {
+          "open_ms": 1796122800000,
+          "close_ms": 1796124600000,
+          "open": "849.02",
+          "high": "852.96",
+          "low": "846.26",
+          "close": "847.19",
+          "volume_contracts": "2103284",
+          "volume_zec": "21032.84",
+          "volume_usdt": "17869700.9603"
+        },
+        {
+          "open_ms": 1796124600000,
+          "close_ms": 1796126400000,
+          "open": "847.19",
+          "high": "847.39",
+          "low": "840.41",
+          "close": "841.87",
+          "volume_contracts": "1523277",
+          "volume_zec": "15232.77",
+          "volume_usdt": "12848236.746"
+        },
+        {
+          "open_ms": 1796126400000,
+          "close_ms": 1796128200000,
+          "open": "841.81",
+          "high": "855.93",
+          "low": "841.26",
+          "close": "849.43",
+          "volume_contracts": "3228550",
+          "volume_zec": "32285.5",
+          "volume_usdt": "27457269.6372"
+        },
+        {
+          "open_ms": 1796128200000,
+          "close_ms": 1796130000000,
+          "open": "849.44",
+          "high": "867.53",
+          "low": "849.44",
+          "close": "854.12",
+          "volume_contracts": "5059272",
+          "volume_zec": "50592.72",
+          "volume_usdt": "43428315.7904"
+        },
+        {
+          "open_ms": 1796130000000,
+          "close_ms": 1796131800000,
+          "open": "854.12",
+          "high": "859.3",
+          "low": "847",
+          "close": "850.08",
+          "volume_contracts": "3775986",
+          "volume_zec": "37759.86",
+          "volume_usdt": "32201133.9758"
+        },
+        {
+          "open_ms": 1796131800000,
+          "close_ms": 1796133600000,
+          "open": "850.07",
+          "high": "856.66",
+          "low": "838.79",
+          "close": "845.08",
+          "volume_contracts": "4082349",
+          "volume_zec": "40823.49",
+          "volume_usdt": "34567940.9058"
         }
       ]
     },
     "15m": {
       "api_bar": "15m",
       "candle_count": 220,
-      "latest_close_utc": "2026-12-01T10:30:00+00:00",
-      "previous_20_avg_volume_zec": "11951.7955",
-      "latest_rvol_zec": "0.5671591352111069838837185593",
+      "latest_close_utc": "2026-12-01T14:00:00+00:00",
+      "previous_20_avg_volume_zec": "15818.5355",
+      "latest_rvol_zec": "1.309766002042350886401588820",
       "candles": [
-        {
-          "open_ms": 1795923000000,
-          "close_ms": 1795923900000,
-          "open": "725.07",
-          "high": "727.19",
-          "low": "723.26",
-          "close": "725.97",
-          "volume_contracts": "717977",
-          "volume_zec": "7179.77",
-          "volume_usdt": "5206367.6022"
-        },
-        {
-          "open_ms": 1795923900000,
-          "close_ms": 1795924800000,
-          "open": "725.96",
-          "high": "726.93",
-          "low": "722.8",
-          "close": "723.24",
-          "volume_contracts": "585357",
-          "volume_zec": "5853.57",
-          "volume_usdt": "4240896.816"
-        },
-        {
-          "open_ms": 1795924800000,
-          "close_ms": 1795925700000,
-          "open": "723.25",
-          "high": "723.47",
-          "low": "720.35",
-          "close": "722.36",
-          "volume_contracts": "729283",
-          "volume_zec": "7292.83",
-          "volume_usdt": "5261975.3701"
-        },
-        {
-          "open_ms": 1795925700000,
-          "close_ms": 1795926600000,
-          "open": "722.36",
-          "high": "724.98",
-          "low": "721",
-          "close": "721.79",
-          "volume_contracts": "652273",
-          "volume_zec": "6522.73",
-          "volume_usdt": "4716389.332"
-        },
-        {
-          "open_ms": 1795926600000,
-          "close_ms": 1795927500000,
-          "open": "721.78",
-          "high": "724",
-          "low": "720.09",
-          "close": "722.49",
-          "volume_contracts": "557840",
-          "volume_zec": "5578.4",
-          "volume_usdt": "4029252.0032"
-        },
-        {
-          "open_ms": 1795927500000,
-          "close_ms": 1795928400000,
-          "open": "722.5",
-          "high": "725.82",
-          "low": "722.04",
-          "close": "724.01",
-          "volume_contracts": "473346",
-          "volume_zec": "4733.46",
-          "volume_usdt": "3429724.1031"
-        },
-        {
-          "open_ms": 1795928400000,
-          "close_ms": 1795929300000,
-          "open": "724",
-          "high": "727.3",
-          "low": "723.4",
-          "close": "725.33",
-          "volume_contracts": "513801",
-          "volume_zec": "5138.01",
-          "volume_usdt": "3731255.5722"
-        },
-        {
-          "open_ms": 1795929300000,
-          "close_ms": 1795930200000,
-          "open": "725.32",
-          "high": "726.86",
-          "low": "722.84",
-          "close": "723.61",
-          "volume_contracts": "761293",
-          "volume_zec": "7612.93",
-          "volume_usdt": "5513448.8447"
-        },
-        {
-          "open_ms": 1795930200000,
-          "close_ms": 1795931100000,
-          "open": "723.6",
-          "high": "726.72",
-          "low": "720.84",
-          "close": "726.26",
-          "volume_contracts": "981236",
-          "volume_zec": "9812.36",
-          "volume_usdt": "7097682.5196"
-        },
-        {
-          "open_ms": 1795931100000,
-          "close_ms": 1795932000000,
-          "open": "726.26",
-          "high": "731.77",
-          "low": "725.83",
-          "close": "729.67",
-          "volume_contracts": "1907939",
-          "volume_zec": "19079.39",
-          "volume_usdt": "13913267.607"
-        },
-        {
-          "open_ms": 1795932000000,
-          "close_ms": 1795932900000,
-          "open": "729.69",
-          "high": "732.34",
-          "low": "727.08",
-          "close": "727.35",
-          "volume_contracts": "981856",
-          "volume_zec": "9818.56",
-          "volume_usdt": "7163062.0528"
-        },
-        {
-          "open_ms": 1795932900000,
-          "close_ms": 1795933800000,
-          "open": "727.36",
-          "high": "728.9",
-          "low": "725.66",
-          "close": "726.21",
-          "volume_contracts": "808305",
-          "volume_zec": "8083.05",
-          "volume_usdt": "5876267.2493"
-        },
-        {
-          "open_ms": 1795933800000,
-          "close_ms": 1795934700000,
-          "open": "726.21",
-          "high": "726.7",
-          "low": "722.22",
-          "close": "722.61",
-          "volume_contracts": "1320715",
-          "volume_zec": "13207.15",
-          "volume_usdt": "9560424.5741"
-        },
-        {
-          "open_ms": 1795934700000,
-          "close_ms": 1795935600000,
-          "open": "722.61",
-          "high": "723.92",
-          "low": "720.34",
-          "close": "720.6",
-          "volume_contracts": "1023846",
-          "volume_zec": "10238.46",
-          "volume_usdt": "7392745.4423"
-        },
         {
           "open_ms": 1795935600000,
           "close_ms": 1795936500000,
@@ -12147,6 +11993,160 @@
           "volume_contracts": "677857",
           "volume_zec": "6778.57",
           "volume_usdt": "5689697.5905"
+        },
+        {
+          "open_ms": 1796121000000,
+          "close_ms": 1796121900000,
+          "open": "837.89",
+          "high": "851.02",
+          "low": "837.83",
+          "close": "847.5",
+          "volume_contracts": "1866088",
+          "volume_zec": "18660.88",
+          "volume_usdt": "15774083.1228"
+        },
+        {
+          "open_ms": 1796121900000,
+          "close_ms": 1796122800000,
+          "open": "847.51",
+          "high": "849.76",
+          "low": "845.72",
+          "close": "849.02",
+          "volume_contracts": "1154529",
+          "volume_zec": "11545.29",
+          "volume_usdt": "9785515.4878"
+        },
+        {
+          "open_ms": 1796122800000,
+          "close_ms": 1796123700000,
+          "open": "849.02",
+          "high": "852.96",
+          "low": "846.28",
+          "close": "846.75",
+          "volume_contracts": "1593480",
+          "volume_zec": "15934.8",
+          "volume_usdt": "13547713.3149"
+        },
+        {
+          "open_ms": 1796123700000,
+          "close_ms": 1796124600000,
+          "open": "846.75",
+          "high": "849.34",
+          "low": "846.26",
+          "close": "847.19",
+          "volume_contracts": "509804",
+          "volume_zec": "5098.04",
+          "volume_usdt": "4321987.6454"
+        },
+        {
+          "open_ms": 1796124600000,
+          "close_ms": 1796125500000,
+          "open": "847.19",
+          "high": "847.39",
+          "low": "841.67",
+          "close": "844.57",
+          "volume_contracts": "846296",
+          "volume_zec": "8462.96",
+          "volume_usdt": "7143033.9766"
+        },
+        {
+          "open_ms": 1796125500000,
+          "close_ms": 1796126400000,
+          "open": "844.6",
+          "high": "845.7",
+          "low": "840.41",
+          "close": "841.87",
+          "volume_contracts": "676981",
+          "volume_zec": "6769.81",
+          "volume_usdt": "5705202.7694"
+        },
+        {
+          "open_ms": 1796126400000,
+          "close_ms": 1796127300000,
+          "open": "841.81",
+          "high": "851.88",
+          "low": "841.26",
+          "close": "851.01",
+          "volume_contracts": "1119505",
+          "volume_zec": "11195.05",
+          "volume_usdt": "9485404.2123"
+        },
+        {
+          "open_ms": 1796127300000,
+          "close_ms": 1796128200000,
+          "open": "851.02",
+          "high": "855.93",
+          "low": "847.93",
+          "close": "849.43",
+          "volume_contracts": "2109045",
+          "volume_zec": "21090.45",
+          "volume_usdt": "17971865.4249"
+        },
+        {
+          "open_ms": 1796128200000,
+          "close_ms": 1796129100000,
+          "open": "849.44",
+          "high": "855.73",
+          "low": "849.44",
+          "close": "853.82",
+          "volume_contracts": "1029359",
+          "volume_zec": "10293.59",
+          "volume_usdt": "8783908.542"
+        },
+        {
+          "open_ms": 1796129100000,
+          "close_ms": 1796130000000,
+          "open": "853.82",
+          "high": "867.53",
+          "low": "852.74",
+          "close": "854.12",
+          "volume_contracts": "4029913",
+          "volume_zec": "40299.13",
+          "volume_usdt": "34644407.2484"
+        },
+        {
+          "open_ms": 1796130000000,
+          "close_ms": 1796130900000,
+          "open": "854.12",
+          "high": "859.3",
+          "low": "852.92",
+          "close": "853.9",
+          "volume_contracts": "1321016",
+          "volume_zec": "13210.16",
+          "volume_usdt": "11305238.632"
+        },
+        {
+          "open_ms": 1796130900000,
+          "close_ms": 1796131800000,
+          "open": "853.91",
+          "high": "856.54",
+          "low": "847",
+          "close": "850.08",
+          "volume_contracts": "2454970",
+          "volume_zec": "24549.7",
+          "volume_usdt": "20895895.3438"
+        },
+        {
+          "open_ms": 1796131800000,
+          "close_ms": 1796132700000,
+          "open": "850.07",
+          "high": "856.66",
+          "low": "843.16",
+          "close": "844.92",
+          "volume_contracts": "2010491",
+          "volume_zec": "20104.91",
+          "volume_usdt": "17100823.9577"
+        },
+        {
+          "open_ms": 1796132700000,
+          "close_ms": 1796133600000,
+          "open": "844.9",
+          "high": "848",
+          "low": "838.79",
+          "close": "845.08",
+          "volume_contracts": "2071858",
+          "volume_zec": "20718.58",
+          "volume_usdt": "17467116.9481"
         }
       ]
     }
